@@ -3,3 +3,6 @@ Welcome bij de IT-Landscape wiki!
 Hier kan je van A-Z alles leren over het vak IT-Landscape.
 
 * [Docker](https://github.com/ChristopheYuStudent/IT-Landscape2/wiki/1.-Inleiding-tot-Docker)
+* CMS
+* MongoDB
+* CICD
